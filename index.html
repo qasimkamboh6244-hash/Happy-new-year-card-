@@ -1,56 +1,336 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Meri Jaan 💗</title>
+<title>For My Muqaddas Janniii 💗</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Georgia,serif;color:#a44e79;background:linear-gradient(135deg,#fff1f7,#f8e5ff,#fff8fb);text-align:center;overflow-x:hidden}
-.page{min-height:100vh;padding:30px 18px;display:flex;justify-content:center;align-items:center;flex-direction:column}
-.card{max-width:470px;width:100%;padding:30px 20px;border:2px solid white;border-radius:30px;background:#ffffffd9;box-shadow:0 8px 35px #e9b4d4}
-h1{font-size:35px;line-height:1.4}
-.poem{font-size:17px;line-height:1.9}
-button{border:0;background:linear-gradient(90deg,#dc83ad,#c77bd7);color:white;padding:14px 27px;border-radius:30px;font-size:17px;margin:15px;cursor:pointer}
-#second{display:none}
-.decoration{font-size:27px;letter-spacing:8px;animation:glow 2s infinite alternate}
-@keyframes glow{from{opacity:.6}to{opacity:1;text-shadow:0 0 12px #efacd2}}
-.heart{position:fixed;bottom:-30px;animation:float 8s linear infinite;pointer-events:none}
-@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ color:#a44e79;
+ background:linear-gradient(135deg,#fff0f6,#f5e5ff,#fff8fb);
+ text-align:center;
+ overflow-x:hidden;
+}
+
+.page{
+ min-height:100vh;
+ padding:25px 16px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ flex-direction:column;
+}
+
+.card{
+ max-width:470px;
+ width:100%;
+ padding:30px 20px;
+ border:2px solid white;
+ border-radius:30px;
+ background:#ffffffdf;
+ box-shadow:0 8px 35px #e9b4d4;
+}
+
+h1{font-size:33px;line-height:1.5}
+h2{font-size:26px}
+h3{font-size:22px}
+
+.poem{
+ font-size:17px;
+ line-height:1.9;
+}
+
+button{
+ border:0;
+ background:linear-gradient(90deg,#dc83ad,#c77bd7);
+ color:white;
+ padding:14px 25px;
+ border-radius:30px;
+ font-size:16px;
+ margin:12px 5px;
+ cursor:pointer;
+ box-shadow:0 4px 12px #e9b4d4;
+}
+
+#page2,#page3{display:none}
+
+.decoration{
+ font-size:25px;
+ letter-spacing:5px;
+ animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+ from{opacity:.6}
+ to{opacity:1;text-shadow:0 0 14px #efacd2}
+}
+
+.heart{
+ position:fixed;
+ bottom:-30px;
+ animation:float 8s linear infinite;
+ pointer-events:none;
+}
+
+@keyframes float{
+ to{
+ transform:translateY(-110vh) rotate(360deg);
+ opacity:0;
+ }
+}
+
+.divider{
+ color:#d88bb3;
+ font-size:23px;
+ margin:15px 0;
+}
 </style>
 </head>
+
 <body>
-<div id="first" class="page">
- <div class="card">
-  <div class="decoration">🎈 🤍 ✨ 🤍 🎈</div>
-  <h1>𝓕𝓸𝓻 𝓜𝔂<br>𝓜𝓮𝓻𝓲 𝓙𝓪𝓪𝓷 💗</h1>
-  <p class="poem">Some souls enter our lives quietly,<br>and turn ordinary moments into<br>the most beautiful memories. 🥹</p>
-  <div class="decoration">♡ 💗 ♡ 💗 ♡</div>
-  <p>✨ A little surprise made with love ✨</p>
-  <button onclick="openPage()">Open My Heart ♡</button>
- </div>
+
+<!-- PAGE ONE: COVER -->
+
+<div id="page1" class="page">
+<div class="card">
+
+<div class="decoration">🎈 🤍 ✨ 🤍 🎈</div>
+
+<h1>
+𝓕𝓸𝓻 𝓜𝔂<br>
+𝓜𝓾𝓺𝓪𝓭𝓭𝓪𝓼<br>
+𝓙𝓪𝓷𝓷𝓲𝓲𝓲 💗
+</h1>
+
+<div class="divider">♡ ─── ✨ ─── ♡</div>
+
+<p class="poem">
+Some people become a beautiful part<br>
+of our lives without even trying.<br>
+And you, my Janniii,<br>
+are one of my most precious blessings. 🥹
+</p>
+
+<div class="decoration">🤍 💗 🤍 💗 🤍</div>
+
+<p>
+A little world of words,<br>
+made especially for you. 🎀
+</p>
+
+<button onclick="showPage(2)">
+Open My Heart ♡
+</button>
+
 </div>
-<div id="second" class="page">
- <div class="card">
-  <div class="decoration">🎀 ✨ 🤍 ✨ 🎀</div>
-  <h1>𝓗𝓪𝓹𝓹𝔂 𝓝𝓮𝔀 𝓨𝓮𝓪𝓻<br>𝓜𝓮𝓻𝓲 𝓙𝓪𝓪𝓷! 💗</h1>
-  <div class="poem">
-   <i>If I could wish upon every star,<br>I'd wish happiness for you,<br>wherever you are. 🌷</i>
-   <p><b>Meri Jaan, Mera Sukoon,<br>My Precious Soul,</b><br>you are my little piece of sunshine,<br>my comfort in chaos,<br>and my sweetest reason to smile. 🥹🤍</p>
-   <i>Some friendships feel like poetry,<br>some hearts feel like home,<br>and some people are so precious<br>that words can never describe them.</i>
-   <p>May every sunrise bring you hope,<br>every sunset leave you peace,<br>and every little moment of this year<br>give you a reason to smile. 🌸</p>
-   <b>Meri Jaan,</b> you deserve all the happiness,<br>all the love and all the beautiful things<br>this world has to offer. 💗
-   <p>May our friendship always remain<br>a beautiful chapter in both our lives.</p>
-   <h3>Love you endlessly,<br>Meri Jaan! 🫂💗</h3>
-  </div>
-  <div class="decoration">🤍 🎈 💗 🎈 🤍</div>
-  <button onclick="backPage()">Back to Cover ♡</button>
- </div>
 </div>
+
+
+<!-- PAGE TWO: FRIENDSHIP POETRY -->
+
+<div id="page2" class="page">
+<div class="card">
+
+<div class="decoration">🌷 ✨ 🎀 ✨ 🌷</div>
+
+<h1>𝓜𝔂 𝓓𝓮𝓪𝓻𝓮𝓼𝓽<br>𝓜𝓾𝓺𝓪𝓭𝓭𝓪𝓼 💗</h1>
+
+<div class="divider">♡ ─── ♡ ─── ♡</div>
+
+<div class="poem">
+
+<i>
+If friendship were a beautiful flower,<br>
+you would be its sweetest bloom.<br>
+If friendship were a lovely poem,<br>
+you would be its most beautiful tune. 🌸
+</i>
+
+<p>
+Meri Jaan, Mera Sukoon,<br>
+My Favourite Soul,<br>
+My Little Sunshine,<br>
+My Happiness,<br>
+My Comfort Person,<br>
+My Precious One,<br>
+My Forever Favourite,<br>
+My Reason to Smile. 🥹🤍
+</p>
+
+<i>
+You are not just someone I talk to,<br>
+you are someone whose presence<br>
+makes ordinary moments feel special.<br>
+Your words bring warmth,<br>
+your smile brings happiness,<br>
+and your friendship means more<br>
+than these little words can ever express.
+</i>
+
+<p>
+Some bonds are made of countless memories,<br>
+some are made of endless conversations,<br>
+and some are simply made of two hearts<br>
+that find comfort in each other. 💗
+</p>
+
+<i>
+And if I had to choose one beautiful thing<br>
+to carry into every new year,<br>
+I would choose the happiness<br>
+of having you in my life. 🌷
+</i>
+
+<p>
+Meri Janniii,<br>
+you are a chapter I never want<br>
+to stop reading. 🫂
+</p>
+
+</div>
+
+<div class="decoration">🤍 🎈 💗 🎈 🤍</div>
+
+<button onclick="showPage(1)">← Previous</button>
+<button onclick="showPage(3)">Next Surprise ♡</button>
+
+</div>
+</div>
+
+
+<!-- PAGE THREE: NEW YEAR WISHES -->
+
+<div id="page3" class="page">
+<div class="card">
+
+<div class="decoration">🎀 🤍 ✨ 🤍 🎀</div>
+
+<h1>
+𝓗𝓪𝓹𝓹𝔂 𝓝𝓮𝔀 𝓨𝓮𝓪𝓻
+</h1>
+
+<h2>𝓜𝓾𝓺𝓪𝓭𝓭𝓪𝓼 𝓙𝓪𝓷𝓷𝓲𝓲𝓲! 💗</h2>
+
+<div class="divider">♡ ─── ✨ ─── ♡</div>
+
+<div class="poem">
+
+<i>
+A brand-new year, a sky of stars,<br>
+A thousand dreams, no matter how far.<br>
+May happiness find you every day,<br>
+And beautiful blessings come your way. 🌸
+</i>
+
+<p>
+My Meri Jaan,<br>
+As another beautiful year begins,<br>
+I wish your heart endless reasons to smile,<br>
+your days full of beautiful moments,<br>
+and your life filled with peace and happiness.
+</p>
+
+<i>
+May your mornings be filled with sunshine,<br>
+your evenings with peaceful thoughts,<br>
+and your nights with beautiful dreams.<br>
+May every little wish of your heart<br>
+find its way towards something wonderful. 🤍
+</i>
+
+<p>
+I hope this year gives you countless memories<br>
+that make you smile even years later.<br>
+May you always feel appreciated,<br>
+valued, respected and loved.
+</p>
+
+<i>
+And when life becomes busy,<br>
+when days turn into months,<br>
+and another year comes around,<br>
+I hope we still have a thousand stories<br>
+to share and a million reasons to smile. 💗
+</i>
+
+<p>
+Thank you for being my Meri Jaan,<br>
+my Mera Sukoon,<br>
+and such a precious part of my life.
+</p>
+
+<h3>
+Here's to more laughter,<br>
+more memories,<br>
+more silly conversations,<br>
+and more beautiful years together! 🎀
+</h3>
+
+<h2>
+Love You Endlessly,<br>
+My Muqaddas Janniii! 🫂💗
+</h2>
+
+<p>
+Forever a special place in my heart. 🤍
+</p>
+
+</div>
+
+<div class="decoration">🎈 🤍 💗 🤍 🎈</div>
+
+<button onclick="showPage(2)">← Previous</button>
+<button onclick="showPage(1)">Back to Beginning ♡</button>
+
+</div>
+</div>
+
+
+<!-- ANIMATED HEARTS -->
+
 <script>
-function openPage(){document.getElementById("first").style.display="none";document.getElementById("second").style.display="flex";window.scrollTo(0,0)}
-function backPage(){document.getElementById("second").style.display="none";document.getElementById("first").style.display="flex";window.scrollTo(0,0)}
-setInterval(()=>{let h=document.createElement("div");h.className="heart";h.innerHTML=["💗","♡","🤍","✨"][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+"vw";h.style.fontSize=(15+Math.random()*15)+"px";h.style.animationDuration=(5+Math.random()*5)+"s";document.body.appendChild(h);setTimeout(()=>h.remove(),10000)},700);
+
+function showPage(number){
+
+ document.getElementById("page1").style.display="none";
+ document.getElementById("page2").style.display="none";
+ document.getElementById("page3").style.display="none";
+
+ document.getElementById("page"+number).style.display="flex";
+
+ window.scrollTo(0,0);
+}
+
+setInterval(()=>{
+
+ let heart=document.createElement("div");
+
+ heart.className="heart";
+
+ heart.innerHTML=["💗","♡","🤍","✨","🌸"][
+ Math.floor(Math.random()*5)
+ ];
+
+ heart.style.left=Math.random()*100+"vw";
+
+ heart.style.fontSize=(15+Math.random()*17)+"px";
+
+ heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+ document.body.appendChild(heart);
+
+ setTimeout(()=>heart.remove(),10000);
+
+},700);
+
 </script>
+
 </body>
 </html>
+
