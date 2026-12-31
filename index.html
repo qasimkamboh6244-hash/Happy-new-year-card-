@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Meri Jaan 💗</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,serif;color:#a44e79;background:linear-gradient(135deg,#fff1f7,#f8e5ff,#fff8fb);text-align:center;overflow-x:hidden}
+.page{min-height:100vh;padding:30px 18px;display:flex;justify-content:center;align-items:center;flex-direction:column}
+.card{max-width:470px;width:100%;padding:30px 20px;border:2px solid white;border-radius:30px;background:#ffffffd9;box-shadow:0 8px 35px #e9b4d4}
+h1{font-size:35px;line-height:1.4}
+.poem{font-size:17px;line-height:1.9}
+button{border:0;background:linear-gradient(90deg,#dc83ad,#c77bd7);color:white;padding:14px 27px;border-radius:30px;font-size:17px;margin:15px;cursor:pointer}
+#second{display:none}
+.decoration{font-size:27px;letter-spacing:8px;animation:glow 2s infinite alternate}
+@keyframes glow{from{opacity:.6}to{opacity:1;text-shadow:0 0 12px #efacd2}}
+.heart{position:fixed;bottom:-30px;animation:float 8s linear infinite;pointer-events:none}
+@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<div id="first" class="page">
+ <div class="card">
+  <div class="decoration">🎈 🤍 ✨ 🤍 🎈</div>
+  <h1>𝓕𝓸𝓻 𝓜𝔂<br>𝓜𝓮𝓻𝓲 𝓙𝓪𝓪𝓷 💗</h1>
+  <p class="poem">Some souls enter our lives quietly,<br>and turn ordinary moments into<br>the most beautiful memories. 🥹</p>
+  <div class="decoration">♡ 💗 ♡ 💗 ♡</div>
+  <p>✨ A little surprise made with love ✨</p>
+  <button onclick="openPage()">Open My Heart ♡</button>
+ </div>
+</div>
+<div id="second" class="page">
+ <div class="card">
+  <div class="decoration">🎀 ✨ 🤍 ✨ 🎀</div>
+  <h1>𝓗𝓪𝓹𝓹𝔂 𝓝𝓮𝔀 𝓨𝓮𝓪𝓻<br>𝓜𝓮𝓻𝓲 𝓙𝓪𝓪𝓷! 💗</h1>
+  <div class="poem">
+   <i>If I could wish upon every star,<br>I'd wish happiness for you,<br>wherever you are. 🌷</i>
+   <p><b>Meri Jaan, Mera Sukoon,<br>My Precious Soul,</b><br>you are my little piece of sunshine,<br>my comfort in chaos,<br>and my sweetest reason to smile. 🥹🤍</p>
+   <i>Some friendships feel like poetry,<br>some hearts feel like home,<br>and some people are so precious<br>that words can never describe them.</i>
+   <p>May every sunrise bring you hope,<br>every sunset leave you peace,<br>and every little moment of this year<br>give you a reason to smile. 🌸</p>
+   <b>Meri Jaan,</b> you deserve all the happiness,<br>all the love and all the beautiful things<br>this world has to offer. 💗
+   <p>May our friendship always remain<br>a beautiful chapter in both our lives.</p>
+   <h3>Love you endlessly,<br>Meri Jaan! 🫂💗</h3>
+  </div>
+  <div class="decoration">🤍 🎈 💗 🎈 🤍</div>
+  <button onclick="backPage()">Back to Cover ♡</button>
+ </div>
+</div>
+<script>
+function openPage(){document.getElementById("first").style.display="none";document.getElementById("second").style.display="flex";window.scrollTo(0,0)}
+function backPage(){document.getElementById("second").style.display="none";document.getElementById("first").style.display="flex";window.scrollTo(0,0)}
+setInterval(()=>{let h=document.createElement("div");h.className="heart";h.innerHTML=["💗","♡","🤍","✨"][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+"vw";h.style.fontSize=(15+Math.random()*15)+"px";h.style.animationDuration=(5+Math.random()*5)+"s";document.body.appendChild(h);setTimeout(()=>h.remove(),10000)},700);
+</script>
+</body>
+</html>
